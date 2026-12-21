@@ -42,5 +42,12 @@ UCI Cleveland Heart Disease dataset: 303 patients, 13 features.
 - Sex recorded as binary
 
 ## What I learned / next steps
-(Write 2 or 3 sentences in your own words, e.g. testing a lower threshold,
-or trying this on a child health dataset.)
+This was my first applied machine learning project. I learned that overall
+scores can hide differences between groups: accuracy looked better for women,
+but only because most of them were healthy, and sensitivity told a different
+story. I also learned how small subgroups (25 affected women) limit what
+conclusions I can draw, and that a simple, explainable model can match a more
+complex one. Next, I would test a lower decision threshold to see whether
+women's sensitivity improves, and repeat this analysis on a child health
+dataset, which is closer to the problem that motivated me to study this field
+
