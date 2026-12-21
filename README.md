@@ -49,5 +49,5 @@ story. I also learned how small subgroups (25 affected women) limit what
 conclusions I can draw, and that a simple, explainable model can match a more
 complex one. Next, I would test a lower decision threshold to see whether
 women's sensitivity improves, and repeat this analysis on a child health
-dataset, which is closer to the problem that motivated me to study this field
+dataset, which is closer to the problem that motivated me to study this field.
 
